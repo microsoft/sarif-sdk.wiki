@@ -42,8 +42,9 @@ In contexts where a JSON document is loaded into an in-memory object model and i
 The typical size of a **node** and an arrayStart is used to determine what to include in the map.
 
 **nodes** are estimated to be 90 bytes, which includes:
+
 | Property | Size |
-| -------- | ----:|
+| ------------- | ------------- |
 | Property Name outside Node | 10 |
 | "start":`[long]`, | 15 |
 | "end":`[long]`, | 15 |
