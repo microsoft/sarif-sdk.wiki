@@ -35,7 +35,6 @@ Query mode is not as sophisticated as the SARIF viewers, but can be used to sepa
 | &&, AND  | AND     |
 | &#124;&#124;, OR | OR |
 | !, NOT | NOT (of following expression) |
-| ( )    | Parentheses can be used to determine precedence |
 
 
 ### Supported Result Columns:
